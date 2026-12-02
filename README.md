@@ -1,177 +1,333 @@
-# Latest update: 1.10.1 · build 91
+# Puppet Desk · version 1.11.0 · build 105
 
-This update requires activation for all installations that have never used an owner-issued code, including older registered copies. Accept the updated [licence agreement](EULA.txt), then contact [@DemonSir696 on X](https://x.com/DemonSir696) privately for a code. The activation prompt shows a request number to include in your message. Puppet controls and display remain unavailable until activation. Existing code-based activations remain valid unless revoked or reset.
+Developed by Hate and LaMDA. PNGTuber and 2D VTuber software for Windows, with voice-reactive puppets, multiplayer guests, hand animations and OBS controls.
 
-Close Puppet Desk and run **Update Puppet Desk** to install normally. No replacement installer is needed for existing public installations. Both editions retain the displayed build number 91.
+[**Download the Windows installer**](https://github.com/anonimations696/Puppet-Desk/releases/latest/download/Install-Puppet-Desk.exe) · [Release page](https://github.com/anonimations696/Puppet-Desk/releases/latest)
 
-# Puppet Desk — Free PNGTuber & VTuber Software for Windows
+Run **Install-Puppet-Desk.exe** for a new installation. Existing users: close Puppet Desk and open **Puppet Desk** or **Update Puppet Desk** to update. The installed programs include **Puppet Desk.exe** and **Update Puppet Desk.exe**. No GitHub account is needed for public downloads.
 
-![Puppet Desk controls, Hands editor and animated puppet](https://github.com/user-attachments/assets/2b86d325-b221-4713-8ff0-137c1d669e4c)
+An owner-issued activation code is required. Accept the [licence agreement](EULA.txt), then contact [@DemonSir696 on X](https://x.com/DemonSir696) privately with your request number. Existing valid activations remain valid. The licensing and offline-revocation rules are unchanged.
 
-**Developed by Hate and LaMDA.** Puppet Desk is free PNGTuber and 2D VTuber software for Windows. Turn your own character images into a voice-reactive streaming avatar, with microphone-driven talking, automatic blinking, layered hands and props, and OBS scene switching.
+## New in this release
 
-Use Puppet Desk for PNGTubing, virtual puppets, livestreams, and recorded videos with OBS Studio. Save six characters with three puppet profiles each, switch views with hotkeys, and position, resize, rotate, or mirror your hand layers. Your microphone drives the mouth states; no webcam or face tracking is required.
+- **Hand Hotkey Board:** independent thumbnail slots, Load file and Load animation, numeric-keypad bindings, view-specific assignments and a Global option.
+- **Import hands:** copy another character/view's saved hand, media and animation into an independently editable preset.
+- **Copy puppet / Paste puppet:** includes all hand libraries, media, board assignments and hand hotkeys.
+- **Hand Off:** an animation can play temporarily and hide again when finished; reloading no longer turns an Off hand on.
+- **Size counters:** 0 / + / − readouts, consistent zero points for newly added keys and single-step arrows.
+- **Lock preview position:** prevents accidental body/window dragging while leaving hand editing and minimize available.
+- **Keyframe selection:** first click selects; a second click-and-drag retimes the key.
+- **Transparent OBS output:** optional local Browser source preserving PNG alpha without Chroma Key.
+- **Mobile Connect:** phone invitations use the active room address.
 
-## Puppet Desk 1.9.0 · build 85 — licensing and Back view
+## User manual
 
-Puppet Desk is **licensed, not sold**. This update asks you to read and accept the [licence agreement](EULA.txt) before registration. Your artwork remains yours.
+Sections use the names shown in the controls. Use Ctrl+F to find a function.
 
-> We reserve the right to suspend or revoke a Puppet Desk licence at our discretion, for any reason, to the extent permitted by applicable law.
+## PUPPET DESK — BUILD 105 / PUBLIC VERSION 1.11.0
 
-Mandatory legal rights remain intact. An owner-issued activation code is required for new installations and for older installations that never activated with a code. An internet connection is required for activation. Existing licence numbers and labels are retained; a pending request does not permit use. After activation, a last-known active licence works offline without an expiry countdown. A received revocation remains saved offline. Checks occur at startup, through **Check now**, and through a persistent status connection while online. If a running app receives a verified revocation, it stops puppet controls and shows a notice requiring the app to close. An offline app cannot receive a new revocation until it reconnects. A service outage preserves the last verified status. Earlier versions are not remotely changed by this update.
+Build 105 features are available in both editions. This is the public edition. Its settings and OBS window names remain unchanged.
 
-**Mode → Licence status** shows your installation number, service and current status. Development and Public have separate installation records. Owner administration is only in Development; it is not included in this public download.
+## HAND OFF / ANIMATION PLAYBACK (BUILD 105)
 
-**Back view:** each puppet can have one Back image, its own hand library and an assignable hotkey (F9 by default). Back has no talking/blinking frames. Left, Front and Right continue working as before.
+Turning a hand Off in Hand Animation Studio, Live Hand Puppeteering or the
+Hand Hotkey Board keeps its resting pose hidden. Playing a saved animation
+temporarily shows its frames, then hides the hand again when a non-looping
+animation finishes. A looping animation continues until stopped or turned Off.
+Pause holds the current animation pose; Stop returns to the original On/Off state.
+Turning Off during playback cancels playback and leaves the hand hidden.
 
-## Activate a licence
+Reloading a saved hand (including the first library entry), choosing another
+saved hand, resetting its pose or refreshing the windows preserves Off.
+Selecting a keyframe does not turn an Off hand on. Use Hand on / the board's Off
+button to enable it again. The other hand's state is independent. Initial loading
+into an empty hand layer still shows the hand normally.
 
-Accept the updated licence agreement, then contact [@DemonSir696 on X.com](https://x.com/DemonSir696) privately for an activation code. Include the request number shown on the activation prompt. Paste the complete code and click **Activate**. Controls and puppet display are not created until activation succeeds. Closing or cancelling the prompt does not bypass activation. Keep it private and save it securely. The default code allows one installation; Development and Public each consume an activation. Reinstallation or loss of local licence data may require the publisher to reset the activations. The owner's administration list shows **Pending activation** after **Refresh list**. There is no automatic approval or push notification. Once activated, the same licence record remains.
+## COPY PUPPET / PASTE PUPPET (BUILD 104)
 
-**Mode → Licence status** shows your licence number and **Check now**. Share that number with the publisher for support. Licensing records include first/last connection IP addresses and a limited connection history after acceptance of the updated agreement. IP addresses do not establish a person's identity. No artwork is uploaded by licensing. See [EULA.txt](EULA.txt) for the data and licensing terms.
+Right-click a puppet slot and choose Copy puppet, then right-click another slot
+and choose Paste puppet. This includes the loaded hands in Front, Side and Back,
+the source character's saved hand animation library, and that puppet slot's
+Hand Hotkey Board assignments and shortcuts for every view. Keyframes, image
+clips, size, position, rotation, mirror, pivots and saved joint locks are retained.
 
-## Install or update
+The destination board replaces its previous assignments, including blank cards.
+Both hand On/Off shortcuts and saved-hand load/play shortcuts follow the copy.
+The Global checkbox remains the application's existing shared preference.
+Side animations retain their usual Left/Right mirroring.
 
-[**Download the Windows installer**](https://github.com/anonimations696/Puppet-Desk/releases/latest/download/Install-Puppet-Desk.exe) · [Official release page](https://github.com/anonimations696/Puppet-Desk/releases/latest)
+Copied hands and every image or movie referenced by their animations have
+independent local files. Editing a copied animation does not change its source.
+Saved hand libraries are shared by the three slots within each character, so
+copying a slot includes that character's saved animations, even unloaded ones.
+Pasting within the same character adds independent copies to that library.
+Puppet view pictures continue to reference their original selected files.
 
-Run **Install-Puppet-Desk.exe** once. It installs **Puppet Desk.exe** with an internal updater and a **Puppet Desk** desktop shortcut. Open **Puppet Desk** normally: it checks for updates before opening. An existing **Update Puppet Desk** shortcut remains usable. Older public installations must run their existing updater once to receive this feature. No GitHub account, GitHub CLI, Python, OneDrive link or manual reinstallation is required. Existing public 1.2 users can use their current updater. Private tester users install the public edition once; their development settings remain separate. The Windows executable is unsigned.
+Missing hand media cancels the paste before the destination is replaced.
+Clear puppet slot also clears that slot's board assignments and hand shortcuts;
+saved library entries and files remain available. Other slots are unchanged.
+An occupied destination still asks for confirmation before replacement.
 
-## Automatic startup updates
+## PREVIEW POSITION LOCK / KEYFRAME SELECTION (BUILD 103)
 
-The normal public Puppet Desk app checks the official release before opening its controls. Available updates are verified and installed before the app continues to licensing. A failed update check can fall back to a verified installed copy; activation and known revocations remain enforced. Updates are not installed over another running copy. New installations need only the normal Puppet Desk shortcut. Development keeps its private updater workflow.
+Lock preview position is beside Fit capture window. While enabled, left-dragging
+the selected puppet body and right-dragging the desktop window cannot move them.
+Dragging the body in the Studio preview is blocked too.
+Hands can still be edited, but dragging a hand past an edge no longer pans the
+desktop window. Minimize puppet and Restore puppet continue to work. Click
+Unlock preview position to move it again. The lock is saved per puppet slot.
+The lock controls mouse movement; it is separate from fixed capture size and
+does not block deliberate Fit capture window operations or loading another slot.
 
-## Start Hosting and Manage Guests
+On the blue-dot keyframe timeline, the first click selects and previews a key
+without moving its time, even if the mouse moves while held. Click and hold the
+already selected key again to drag it. Small pointer jitter does not retime it.
+Clicking the empty rail still scrubs; time arrows and copy/paste still work.
 
-Choose **Mode → Host**, then **Connection → Start Hosting**. The opening window shows elapsed time while Puppet Desk checks the public room address. Choose **Cancel** to stop. When the room is ready, the same window becomes **Manage Guests**, where you can copy the invitation. To recover a guest window, select the guest and click **Recenter selected puppet** beside **Guest puppet size**.
+## SIZE COUNTERS (BUILD 102)
 
-## Host-side guest sizing (1.7.0)
+Size sliders show a signed change from the original loaded size: 0 at the
+starting width, +1 for one pixel wider, -1 for one pixel narrower. Dragging updates
+the number too. Main puppet size now has one-step arrow buttons as well.
+
+New keys added with Add / replace key and new image frames start at the shared
+zero width, rather than inheriting the size of the previously displayed key.
+Add the new key first, then adjust its size. Image aspect ratios are preserved.
+Existing saved keys are not reset. Replacing an existing key, deliberate pose
+edits and pasting a copied key keep their chosen sizes.
+
+Hand Animation Studio and Live Hand Puppeteering share the same reference for
+each hand asset, character, puppet slot and view. Selecting another keyframe or
+clip does not reset zero, so equal numbers within that animation mean equal
+widths. The reference is saved across reloads and restarts. Existing hands use
+their loaded width when first opened in this version as their starting reference.
+Different artwork can have different starting widths; equal offsets for different
+artwork do not necessarily mean equal pixel widths. Live Hand Puppeteering also
+shows the actual width in its existing Size information line.
+
+Each local puppet slot and each host-assigned guest slot has its own saved size
+reference. Rotation values remain angles in degrees. Counters only describe size;
+they do not change how keyframes, hand attachment, scaling or undo work.
+
+## IMPORT HANDS (BUILD 100)
+
+Hand Animation Studio > Import hands (above Load saved) copies a saved hand
+animation from another character into the current character and view.
+
+1. Select the destination character, puppet slot and facing view.
+2. Open Hand Animation Studio and select Left hand or Right hand.
+3. Click Import hands. Expand the source character, then Front, Side (Left /
+   Right), or Back. Choose a named animation and click Import.
+   Import and Cancel stay in the bottom action row when resizing the window.
+   Enter imports the selected animation; Escape cancels.
+4. The imported animation is saved as a separate copy and loaded into the
+   selected hand. Edit it in the Studio; pose edits save automatically. Change
+   Animation name and click Save to rename it or save other changes.
+
+Imports retain all keys, clip pictures and durations, loop, position, size,
+rotation, mirror, visibility and pivot settings. Joint locks are included for
+animations saved in build 99 or later. Sizes and positions retain their
+proportions relative to the destination puppet, so they follow its scale.
+Side animations continue to mirror between Left and Right.
+
+Artwork and movie files referenced by the animation are copied into the current
+character's managed studio-hands folder. Editing or deleting the imported preset
+does not change the original character's animation or artwork. Repeated imports
+get distinct names and media copies. Missing artwork cancels the import; restore
+the missing files first. An animation must have at least one saved keyframe.
+
+Saved libraries are grouped by character and view, shared by that character's
+three puppet slots. Import loads into the currently selected slot; the copied
+preset is also available from that character/view's Saved hands list.
+
+## TRANSPARENT OBS OUTPUT (BUILD 98)
+
+True transparent PNGs can preserve fine jewellery, feathers and soft edges.
+The optional transparent output draws the puppet and its visible hands directly
+onto a transparent canvas, without mixing their edges with the green background.
+It includes facing, mouth, blink, fades and hand animation at approximately 15 fps.
+The existing desktop puppet window and Window Capture remain unchanged.
+
+Setup:
+1. In Puppet Desk, use Fit capture window... to fit the puppet and visible hands.
+   Leave enough extra space for the full range of hand animation.
+2. Reopen Fit capture window... and choose Transparent OBS output... .
+   For a guest, use Manage Guests > Fit guest capture window... instead.
+3. Click Copy URL. In OBS Sources, add a Browser source. Leave Local file off,
+   paste the URL, and enter the Width and Height shown in Puppet Desk.
+4. Do NOT apply Chroma Key to this Browser source. Hide the old Window Capture
+   when comparing the result so its green edges do not overlap the new output.
+5. Keep Puppet Desk running. Close settings only closes the settings dialog.
+
+The URL is local to this computer, needs no internet tunnel and starts again
+when that puppet window opens. Each guest slot can have a separate output.
+The canvas dimensions remain fixed across resizing and restarting. Movement
+outside the canvas is clipped. To change the canvas, Stop transparent output,
+fit the capture again and reopen Transparent OBS output; update the OBS URL and
+dimensions. Stop transparent output also disables automatic restart.
+
+The output cannot remove marks already painted into an image. JPG backgrounds
+remain opaque. Large canvases and multiple outputs cost more CPU; fit the capture
+closely while allowing room for movement. This is an optional output;
+existing OBS Window Capture source selections are not renamed or replaced.
+
+## LICENCE AGREEMENT / LICENCE STATUS
+
+This update introduces installation licensing. Before registration, read the
+agreement, tick its acceptance checkbox and select Accept and continue. Decline
+and exit closes the updated app. Downloading an update alone does not accept it.
+Puppet Desk is licensed, not sold. The agreement explains revocation and the
+licensing data sent; it does not transfer ownership of your artwork.
+
+Mode > Licence status shows the installation's licence number, status, service
+address and last check result. Use Check now to retry. Text can be selected/copied
+to identify the installation. Each Windows account/edition has its own record.
+Licence data is separate from artwork/settings, under
+%LOCALAPPDATA%\PuppetDesk-Licences\PuppetDesk.
+First registration is required. New installations need
+an owner-issued activation code. Existing installations that never used a code
+must activate too; their licence numbers and labels are preserved.
+After registration, a known active licence continues offline without a countdown.
+Both editions check at startup (including updater relaunch) and when you select
+Check now or Check again. Running apps also maintain an authenticated live status
+connection; it retries after disconnection. A verified revocation disables puppet
+control and requires exiting through the notice. A service outage preserves the last
+verified status. A newly issued revocation cannot reach a disconnected computer.
+A received revocation is saved locally and stops the updated app, including when
+offline. Restoring access requires a verified server restoration. The notice has
+normal Exit controls; artwork and settings are preserved. Earlier app versions
+are not remotely changed by this update. This is not tamper-proof DRM.
+
+BACK VIEW
+Each character's three puppet profiles now have a single Back picture in View pictures.
+Load the Back image, then use Puppet views > Back or its editable hotkey (default F9).
+Left / Front / Right remain F6 / F7 / F8 by default. Key bindings use the same Global
+option as the other views. Back uses one frame regardless of microphone or blinking;
+automatic blinking is unavailable in Back view. Resize, position, undo/redo, copy/paste,
+and saved profiles work as usual. Back starts with its own empty hand assignments and
+library; Front and Side hands are retained when switching back. Back artwork and saved
+hand animations are included in sharing. For Back view multiplayer, host and guest
+must both use build 105 or later; old hosts do not understand Back view.
+
+HOST GUEST RESIZE RECOVERY (1.7.2)
+Hosting > Manage Guests: choose an assigned performer. The Guest puppet size slider now preserves the puppet's position while its capture canvas and hands expand, and keeps the artwork within the selected monitor's working area. The new Recenter selected puppet button is immediately beside the slider. Use it to bring a misplaced or off-screen guest back to the centre of the host's primary monitor without reconnecting or changing their saved size. The new position is saved for that host puppet slot.
+
+Guest window location: Right-drag the assigned guest puppet window on the host desktop. Puppet Desk automatically remembers that position per host character and puppet slot, including on secondary monitors. Reassigning or reconnecting to the same slot restores its placement across host restarts. If the saved monitor is absent, the window opens on the primary monitor.
 
 Host guest size: In Hosting > Manage Guests, select an assigned guest in Connected guests and drag Guest puppet size. The host’s output window, puppet, and both live hand layers resize together. The host remembers the size per character/puppet slot; guest settings and other performers are unaffected.
 
-## Trusted rejoin and hand animation transfer (1.6.0)
+Multiplayer rejoin and artwork: Connect to Host remembers the last valid invitation. An internet room invitation expires when the host ends that room. New arrivals open Manage Guests. Assign the guest first, then click Trust this puppet for a verified guest. Rejoining restores the assigned slot without reopening the manager. Forget trusted puppet or Forget all trusted puppets revokes the assignment. Desktop identity is per Windows user, character and puppet slot; mobile identity is per browser storage origin. Older guests can still join manually. On updated Windows peers, Offer puppet artwork includes the active character’s saved Front and Side hand presets with referenced pictures and movies (64 MB per package). The host must approve imports. Share live hands still controls live performance.
 
-Trusted rejoin and artwork transfer: Update both PCs. Connect to Host remembers the last invitation. New guests open Manage Guests; assign a slot and click Trust this puppet to restore that guest’s assignment on return. A new room requires a new invitation. Offer puppet artwork includes the active character’s saved Front and Side hand animations and their referenced media. Import artwork and assign requires host approval (64 MB per offer). Share live hands streams the performance separately.
+MULTIPLAYER — SHARE LIVE HANDS (1.5.0)
+Update both Windows PCs. Host: choose Mode > Host, open an internet room, then assign a puppet in Manage Guests. Guest: connect, open Connection > Share live hands, then use Live Hand Puppeteering as usual. Both hand layers travel with their current pictures, movement, size, rotation, pivot, mirror and visibility; movie frames and timeline image changes are included. The host sees them on that guest’s existing OBS puppet window. Connection > Stop sharing hands hides both layers. This shares the live performance, not editable preset files. Mobile Connect still controls facing, mouth and blink. Custom relays without hand support keep their existing controls.
 
-## Microphone input
+Guest mouth source (development): In Hosting > Manage Guests, select the connected performer and click Use Discord mic. Keep the host’s Discord Desktop window visible and point at the outside edge of that caller’s avatar while they are quiet during the five-second countdown. Puppet Desk samples only that small on-screen area for the green speaking ring. If the caller moves in the list or the layout changes, bind it again. A covered ring closes the mouth. The guest keeps control of facing and blink. Use guest mic restores the existing input for this connection; the phone’s Start Mic button is unchanged. No Discord audio is captured or recorded.
 
-Open **Microphone → Microphone input**, select the recording device by name and click **Start Mic**. Speak and watch the green level meter. **Refresh** lists newly connected devices. Choose **Windows default input** to follow Windows when starting capture. Puppet Desk remembers the selected input on this PC.
+Hosting — Manage Guests: While hosting, click Hosting · N guests → Manage Guests… to reopen the window. Connected guests shows all current connections and their assigned host character and puppet slot. Closing the window keeps the room and puppets running.
 
-## Public 1.5.0 · Multiplayer hands
+Hand Animation Studio: Copy hand copies the loaded hand in the selected slot. Change facing, choose the destination hand slot, and use Paste hand. The new preset has independent artwork, image clips and motion keys. Its name ends in L, R or Front. Delete saved hand removes the selected library entry after confirmation; original artwork stays on disk.
 
-Update **both Windows PCs** and start a new internet room. Once the host assigns the guest a puppet, the guest can open **Connection → Share live hands** and play any gesture from **Live Hand Puppeteering**. Both hands appear in that guest’s existing OBS capture window. Hand position, rotation, size, mirror, on/off, image changes and movie frames follow the guest. The host does not need the original hand files. **Stop sharing hands** hides both layers. This streams the live performance; it does not install editable presets on the host.
+Hand Animation Studio uses a 25 fps editing timeline. Each arrow press steps 0.04 seconds, or moves the selected key by one frame. Front and side views have separate saved hands per character. Load and save a hand while facing Left or Right to use it on both sides; the opposite facing mirrors its artwork and movement. Existing saved hands remain in Front.
 
-**Hosting → Manage Guests…** reopens the roster. For a phone guest, use **Copy phone link** to open **Puppet Desk Mobile Connect**. The phone controls facing, mouth and blink; shared hands originate on Windows. For Windows hand editing, Studio also supports **Copy hand**, **Paste hand** across views, and **Delete saved hand**.
-
-## Public 1.4.0 · Build 49 — Front and side hands
-
-Hand Animation Studio uses a 25 fps editing timeline. Each arrow press steps one frame (0.04 seconds), or moves the selected key by one frame. Each character has separate Front and Side hand libraries in Studio and Live Hand Puppeteering. Existing hands stay in Front. Load and save a hand facing Left or Right to use it on both sides; turning the other way mirrors the artwork and animation.
-
-## Public 1.3.2 · Build 48 — Hand Animation Studio
-
+HAND ANIMATION STUDIO — PUBLIC 1.3.2 / BUILD 48 REVISION
 Select a hand in the Studio. Left-drag it in the Studio preview or the actual puppet output window to move it. Shift+left-drag horizontally to rotate; Ctrl+left-drag horizontally to resize. When the Studio is editing, these changes save at the current time. An edit between keys adds a motion key. Playback and live puppeteering do not rewrite saved keys.
-
 The full-width motion and image timelines share a time scale. Scroll the wheel over a timeline to zoom around the pointer; use the scrollbar below to pan. Click a blue key and press Ctrl+C, move the playhead and press Ctrl+V to paste. Pasting at an occupied time replaces that key.
-
 In Live Hand Puppeteering, choosing a saved hand in either dropdown loads it immediately into that hand slot.
 
+NEW IN 1.3.1 — CLEAR PUPPET SLOT / REPLACE EXISTING PUPPET / CONNECTION COLOURS
+Copy puppet / Paste puppet: Right-click the source puppet button and choose Copy puppet. Then right-click the destination puppet button and choose Paste puppet. You can copy between any of the 18 slots (six characters, three puppets each). If the destination is occupied, even if it has only been renamed, “Replace existing puppet?” names the destination and defaults to No. Yes replaces it; No leaves it alone.
 
-## Public 1.3.1 · Build 48 — Puppet slots and connection colours
-
-Build 48 is the application build shown by both editions for this release. GitHub Actions run 50 produced the development Build 48 package. The run number identifies a build job; it is not the Puppet Desk version.
-
-**Copy puppet / Paste puppet:** Right-click the source puppet button and choose Copy puppet. Then right-click the destination puppet button and choose Paste puppet. You can copy between any of the 18 slots (six characters, three puppets each). If the destination is occupied, even if it has only been renamed, “Replace existing puppet?” names the destination and defaults to No. Yes replaces it; No leaves it alone.
-
-**Clear puppet slot:** Right-click the puppet button and choose Clear puppet slot. Check the character and puppet named in “Clear puppet slot?” before choosing Yes. The default is No. Confirming resets that slot's view and hand assignments, settings, name and OBS scene override. Other slots, original media and saved hand presets stay on disk.
+Clear puppet slot: Right-click the puppet button and choose Clear puppet slot. Check the character and puppet named in “Clear puppet slot?” before choosing Yes. The default is No. Confirming resets that slot's view and hand assignments, settings, name and OBS scene override. Other slots, original media and saved hand presets stay on disk.
 
 The top row of Puppet Desk Controls is red while hosting and green while connected to a host as a client. Offline, connecting and Host · Ready use the default colour.
 
-## New in 1.3.0 — Multiplayer and guest artwork
+1. HOST — Mode > Host / Connection > Start Hosting…
+   Choose Mode > Host, then Connection > Start Hosting… . On first use,
+   Puppet Desk downloads its tunnel helper. Wait for Manage Guests to open.
+   Click Copy invite and send the invitation privately to each performer.
+   The ZIP download link installs nothing into the room: guests need the
+   separate room invitation to connect. One host can accept three guests.
 
-Host one puppet and up to three guests. Each guest gets their own OBS Window Capture target. The host can import offered pictures into any of six characters' three puppet slots. Locally, **Copy puppet** / **Paste puppet** duplicates a full setup, including its hands and saved hand animations.
+2. CLIENT — Connect to Host… / Offer puppet artwork…
+   Select the character and puppet profile you want the host to see. Check
+   that its Front and Right pictures are loaded on your PC.
+   Leave Mode on Client. Click Connection > Connect to Host…, paste the
+   invitation and connect. Choose Yes when asked to offer your artwork.
+   If you skipped the prompt, use Connection > Offer puppet artwork… .
+   The host must accept your offer before the pictures upload.
 
-### HOST — Mode > Host / Connection > Start Hosting…
-Choose Mode > Host, then Connection > Start Hosting… . On first use,
-Puppet Desk downloads its tunnel helper. Wait for Manage Guests to open.
-Click Copy invite and send the invitation privately to each performer.
-The installer download and the room invitation are separate. Guests use the invitation to connect. One host can accept three guests.
+3. HOST — Manage Guests… / Import artwork and assign
+   Open Connection > Manage Guests… . Select the connection marked
+   Artwork offered. Guests appear by connection ID; having them join one
+   at a time makes them easier to identify.
+   Under Host artwork (saved character and puppet), choose the destination.
+   Example: select Character 4 / Puppet 1, then click Import artwork and
+   assign. Check the destination in the confirmation and click Yes.
+   The host's names and slot numbers do not need to match the client's.
 
-### CLIENT — Connect to Host… / Offer puppet artwork…
-Select the character and puppet profile you want the host to see. Check
-that its Front and Right pictures are loaded on your PC.
-Leave Mode on Client. Click Connection > Connect to Host…, paste the
-invitation and connect. Choose Yes when asked to offer your artwork.
-If you skipped the prompt, use Connection > Offer puppet artwork… .
-The host must accept your offer before the pictures upload.
+   This replaces the destination's view assignments, including empty
+   ones. Use a spare slot if you want to keep its existing setup. Original
+   files on disk and the destination's other settings are retained.
+   After import, Puppet Desk assigns that slot to the guest and opens its
+   puppet output window. The pictures stay on the host PC after disconnect
+   or restart. Find the PNG copies under:
+   %APPDATA%\PuppetDesk\character-4\received-artwork\puppet-1
+   Each import has its own subfolder; the numbers follow your chosen slot.
 
-### HOST — Manage Guests… / Import artwork and assign
-Open Connection > Manage Guests… . Select the connection marked
-Artwork offered. Guests appear by connection ID; having them join one
-at a time makes them easier to identify.
-Under Host artwork (saved character and puppet), choose the destination.
-Example: select Character 4 / Puppet 1, then click Import artwork and
-assign. Check the destination in the confirmation and click Yes.
-The host's names and slot numbers do not need to match the client's.
+   Already have the artwork? Select the guest and your existing puppet
+   profile, then click Assign puppet instead. No download is necessary.
 
-This replaces the destination's eight view assignments, including empty
-ones. Use a spare slot if you want to keep its existing setup. Original
-files on disk and the destination's other settings are retained.
-After import, Puppet Desk assigns that slot to the guest and opens its
-puppet output window. The pictures stay on the host PC after disconnect
-or restart. Find the PNG copies under:
-%APPDATA%\PuppetDesk\character-4\received-artwork\puppet-1
-Each import has its own subfolder; the numbers follow your chosen slot.
+4. WHAT TRANSFERS / OBS WINDOW CAPTURE
+   Artwork: Front and Right each have idle, talk, blink and talk-blink
+   pictures. Left mirrors Right. View assignments are preserved even if
+   filenames match. Back and saved hand animations are included too. Saved hand
+   media supports PNG/JPG/JPEG images; unsupported attachments are rejected.
+   The bundle limit is 64 MB, with 32 MB for view PNG data. Each picture must
+   fit within 4096 pixels per side and 8 megapixels, with 32 megapixels
+   total per view/hand image set. Live hand performance is shared separately
+   through Connection > Share live hands.
 
-Already have the artwork? Select the guest and your existing puppet
-profile, then click Assign puppet instead. No download is necessary.
+   Live performance: facing, mouth and blink states go to the host. Use
+   your normal voice call for sound. In OBS on the host PC, add a Window
+   Capture for the guest's named puppet window. Keep the host's own
+   capture. Ask the guest to turn Left, then Front, to check the assignment.
 
-### WHAT TRANSFERS / OBS WINDOW CAPTURE
-Artwork: Front and Right each have idle, talk, blink and talk-blink
-pictures. Left mirrors Right. View assignments are preserved even if
-filenames match. No hands, hand animations or client folder paths are
-included. The transfer limit is 32 MB of PNG data; each picture must
-fit within 4096 pixels per side and 8 megapixels, with 32 megapixels
-total across the puppet.
+5. LOCAL ONLY — Copy puppet / Paste puppet
+   Right-click a puppet name under a character and choose Copy puppet.
+   Select the destination character, right-click its destination puppet
+   name and choose Paste puppet. All six characters have three slots:
+   for example, copy Character 1 / Puppet 3 into Character 4 / Puppet 1.
 
-Live performance: facing, mouth and blink states go to the host. Use
-your normal voice call for sound. In OBS on the host PC, add a Window
-Capture for the guest's named puppet window. Keep the host's own
-capture. Ask the guest to turn Left, then Front, to check the assignment.
+   This copies the puppet name, view assignments, both hand layers and
+   their saved animations, position, size, rotation, joints, visibility,
+   profile settings and OBS scene override. Hand media is copied locally;
+   view pictures still refer to existing files. Build 104 also copies all
+   animation image/movie files and the hand hotkey board (see above).
+   Shared microphone preferences still apply. Pasting into an inactive
+   slot does not put it on air. The clipboard lasts until the app closes.
+   To duplicate an imported guest puppet, import it first, then use these
+   commands on the host PC. Copy/Paste does not transfer hands over the network.
 
-### LOCAL ONLY — Copy puppet / Paste puppet
-Right-click a puppet name under a character and choose Copy puppet.
-Select the destination character, right-click its destination puppet
-name and choose Paste puppet. All six characters have three slots:
-for example, copy Character 1 / Puppet 3 into Character 4 / Puppet 1.
-
-This copies the puppet name, view assignments, both hand layers and
-their saved animations, position, size, rotation, joints, visibility,
-profile settings and OBS scene override. Hand media is copied locally;
-view pictures and animation image clips still refer to existing files.
-Shared microphone preferences still apply. Pasting into an inactive
-slot does not put it on air. The clipboard lasts until the app closes.
-To duplicate an imported guest puppet, import it first, then use these
-commands on the host PC. Copy/Paste does not transfer hands over the network.
-
-### DISCONNECT / TROUBLESHOOTING
-Connected but no puppet window? The host must use Assign puppet or
-finish Import artwork and assign. Connecting alone opens no window.
-No artwork offer? Use Puppet Desk 1.3.0 or later on both PCs, start the room
-with Start Hosting…, load the guest's pictures and choose Offer puppet
-artwork… on the client. The custom relay option is for manual assignment.
-To leave, the guest chooses Connection > Disconnect. The host can close
-the room for everyone with Connection > End Show… . Starting a new room
-creates a new invite; the old invite will no longer work.
+6. DISCONNECT / TROUBLESHOOTING
+   Connected but no puppet window? The host must use Assign puppet or
+   finish Import artwork and assign. Connecting alone opens no window.
+   No artwork offer? Use compatible Build 48 apps on both PCs, start the room
+   with Start Hosting…, load the guest's pictures and choose Offer puppet
+   artwork… on the client. The custom relay option is for manual assignment.
+   To leave, the guest chooses Connection > Disconnect. The host can close
+   the room for everyone with Connection > End Show… . Starting a new room
+   creates a new invite; the old invite will no longer work.
 
 
-## New in 1.2.0 — Hand Studio Update with Live Hand Puppeteering Window
+PUPPET DESK FOR WINDOWS
+DETAILED USER GUIDE — 2 November 2026
+Developed by Hate and LaMDA
 
-Create gestures in **Hand Animation Studio** with blue motion keys, automatic pose saving, thumbnail image clips, drag-and-drop replacement, split/trim tools and Undo/Redo. Perform with saved gestures in the separate **Live Hand Puppeteering** window. Each character has its own saved hand library.
+This guide covers the development edition. It describes the current
+controls and behaviour; it is not a promise of features planned for later.
+Puppet Desk is an original desktop puppet application for Windows.
 
-## Full user manual
-
-Find sections by the names printed on the controls. Use Ctrl+F for a control name.
-
-CONTENTS
+## CONTENTS
 
   1. Puppet Desk overview
   2. Install or Update Puppet Desk
@@ -221,11 +377,7 @@ setups. Only the selected character and puppet setup is displayed.
 
 ## 2. Install or Update Puppet Desk
 
-Download Install-Puppet-Desk.exe from the official GitHub Releases page and run it once.
-The installer downloads and verifies the published app, creates desktop shortcuts,
-and keeps a rollback copy when updating. No compilation is needed.
-Launch from the Puppet Desk desktop shortcut. Close the app before updating.
-Settings are stored separately in AppData and are preserved by updates.
+Download Install-Puppet-Desk.exe from the official GitHub release page (section 15). Close Puppet Desk before updating. Launch Puppet Desk when installation finishes. The public updater requires no GitHub account.
 
 
 ## 3. First-time setup
@@ -402,7 +554,7 @@ Load left hand / Load right hand:
   WMV, AVI, MOV and M4V; playback depends on Windows codec support. Transparent
   PNGs preserve their transparency. GIFs are loaded as still hand images.
 
-  Loading turns that hand on and selects it for movement. A first-time load,
+  Initial loading into an empty layer shows the hand. Reloading preserves its existing Off state. A first-time load,
   very tiny hand, or hand detected outside the preview/screens is repositioned
   beside the puppet at a useful size. Replacing an already visible hand usually
   keeps its pose. A file with saved keyframes starts at its first saved key.
@@ -443,7 +595,7 @@ Play / Pause:
 Reset hand pose:
   Places the hand beside the puppet at roughly half the puppet's width,
   resets rotation to zero and the pivot to its centre, unlocks the joint,
-  turns the hand on, and selects it. The file and Mirror setting are retained.
+  preserves its On/Off state, and selects it. The file and Mirror setting are retained.
   This action can be undone. Use it when a hand is lost, tiny or badly placed.
 
 Movie transparency:
@@ -479,8 +631,8 @@ hands with it. Unlock the joint when you want to reposition the arm.
 
 This is one pivot per hand layer. It does not bend a single picture into a
 multi-joint skeleton, track a face, or automatically reposition arms for each
-Front/Left/Right view. Each puppet currently has one shared hand pose across
-its body views.
+view. Front, shared Left/Right (Side), and Back keep separate hand setups.
+Side artwork and animations mirror when switching between Left and Right.
 
 
 ## 11. Microphone — Start Mic / Stop Mic / Voice threshold / Mouth hold (ms) / Blink automatically for selected view / All puppets
@@ -496,9 +648,9 @@ All puppets (share microphone across all characters):
   Blink preferences remain specific to each view/profile.
 
 
-Start Mic starts capture from the Windows default recording microphone.
-Stop Mic stops it. Choose the desired default device in Windows before starting
-capture; this version has no device selector inside Puppet Desk.
+Choose Microphone input in the Microphone section, then click Start Mic.
+Refresh lists newly connected devices. Windows default input follows the Windows
+default when capture starts. Stop Mic stops capture.
 
 Voice threshold:
   Sets how loud the input must be to trigger talking. Lower values react to
@@ -561,7 +713,7 @@ Global view hotkeys and shared microphone settings are separate options.
 
 For a mouse with programmable buttons, assign the matching keyboard keystroke
 in your mouse's software. Puppet Desk receives that keystroke as a view command.
-There are currently no separate bindings for switching characters, puppet slots or hands.
+Hand bindings are configured separately in Hand Hotkey Board. Character/puppet selection has no dedicated key binding.
 
 
 ## 13. Undo (Ctrl+Z) / Redo (Ctrl+Y)
@@ -657,7 +809,7 @@ Hand is missing:
   - If the button says Hand on, click it to show that hand.
   - Check the slot has a filename.
   - Select that hand and use Reset hand pose.
-  - Reload its file; loading turns it on and selects it.
+  - Reload its file if missing, then use Hand on to show it.
   - Check whether an opaque right-hand picture is covering the left hand.
   - A still image's Play button being disabled is normal.
   - If the problem persists, provide the exact image and a diagnostic report.
@@ -718,8 +870,8 @@ Copy view report:
 Current limits:
   - Six characters, each with three setups; one displayed puppet at a time.
   - Two hand/prop layers per puppet.
-  - Front artwork plus Right artwork; Left mirrors Right.
-  - One hand pose per puppet, shared across its directional views.
+  - Front and Right artwork plus one Back image; Left mirrors Right.
+  - Separate Front, shared Side and Back hand setups per puppet.
   - One pivot per hand; no automatic skeletal bending or face tracking.
   - GIFs are still pictures in this workflow.
   - Video support depends on Windows codecs.
@@ -817,10 +969,7 @@ The distributed ZIP contains no personal OBS settings or passwords.
 
 ## 20. Update Puppet Desk / Rollback Puppet Desk
 
-Close Puppet Desk, then use the Update Puppet Desk desktop shortcut.
-First installation: run Install-Puppet-Desk.exe. After installation, use Update Puppet Desk.
-The public updater downloads the latest published stable Puppet Desk release.
-No GitHub account or GitHub CLI is needed. Your settings remain in AppData.
+Close Puppet Desk and run Update Puppet Desk. It installs the latest verified public release from GitHub. The managed installation retains the previous version for rollback; use its rollback command if required. Your saved settings are retained.
 
 
 ## 21. Minimize puppet / Restore puppet
@@ -834,188 +983,188 @@ The app keeps normal window coordinates separately from Windows' minimized
 coordinates, so minimize/restore does not change saved placement or alignments.
 Character/profile changes while minimized load normally and appear on restore.
 
-RETURNING FROM THE EXPERIMENTAL BROWSER OUTPUT
-The separate Browser output and Hide desktop puppet option have been removed.
-In OBS, disable/remove Puppet Desk's Browser Source and re-enable your original
-Window Capture source. If needed, select the PuppetDesk Puppet window again.
-All your saved characters and OBS scene-switching assignments are preserved.
-The old browser-output.txt settings file is ignored and can be left alone.
-The app no longer runs the local Browser output server.
+TRANSPARENT CAPTURE
+The current optional Transparent OBS output is available through Fit capture window.
+Use its Browser source URL without Chroma Key to preserve PNG alpha edges.
+Existing Window Capture sources continue to work.
 
 
 ## 22. Donate
 
-Click **Donate** at the top of **Puppet Desk Controls** to open the support dialog. It links to [@DemonSir696 on X](https://x.com/DemonSir696) and explains how to support future Puppet Desk projects, including Puppet Desk Audio Bridge.
-
-The X Money instructions apply when that feature is available to your X account. Review the recipient and payment details in X before sending. Puppet Desk does not collect payment details or process donations. Click **Close** to return to the controls.
+Click Donate at the top of Puppet Desk Controls to open the support dialog.
+It explains how to support future Puppet Desk projects, including Puppet Desk
+Audio Bridge, and links to https://x.com/DemonSir696 in your default browser.
+X Money instructions apply when that feature is available to your X account.
+Review the recipient and payment details in X before sending. Puppet Desk does
+not collect payment details or process donations. Close dismisses the dialog.
 
 
 ## 23. Hand Animation Studio
 
-Click **Hand Animation Studio** in the main controls to create and edit hand animations. It replaces the former **Open Hands window** editor. The Studio contains both hand slots, joints, blue motion keyframes, an image-clip timeline and a preview of the puppet with its hands.
+Click Hand Animation Studio in the main controls to create and edit hand animations. It replaces the former Open Hands window editor. The Studio contains both hand slots, joints, blue motion keyframes, an image-clip timeline and a preview of the puppet with its hands.
 
-Use the Studio when making animations; use **Hands — Live Hand Puppeteering** when performing with saved animations. Both windows are independent: click a window to bring it forward. Their X buttons hide them without closing Puppet Desk or stopping an animation. Use the playback controls to stop it.
+Use the Studio when making animations; use Hands — Live Hand Puppeteering when performing with saved animations. Both windows are independent: click a window to bring it forward. Their X buttons hide them without closing Puppet Desk or stopping an animation. Use the playback controls to stop it.
 
-The output window is still named **PuppetDesk Puppet**, and the main controls are still **Puppet Desk Controls**. Keep OBS Window Capture pointed at **PuppetDesk Puppet**. The Studio and live hand windows are tool windows excluded from normal OBS capture matching.
+The output window is still named PuppetDesk Puppet, and the main controls show build 105. Keep OBS Window Capture pointed at PuppetDesk Puppet. The Studio and live hand windows are tool windows excluded from normal OBS capture matching.
 
-### Left hand / Right hand / Load Left hand / Load Right hand
+Left hand / Right hand / Load Left hand / Load Right hand
 
-Choose the slot in the animation dropdown or with **Select Left hand** / **Select Right hand**. Load a PNG, JPG, BMP, GIF still image or a movie supported by Windows. The two hand slots play independently. They are separate layers, not automatically mirrored copies.
+Choose the slot in the animation dropdown or with Select Left hand / Select Right hand. Load a PNG, JPG, BMP, GIF still image or a movie supported by Windows. The two hand slots play independently. They are separate layers, not automatically mirrored copies.
 
-Use **Size**, **Rotate** and **Mirror** to match the artwork to your puppet. Size arrows change the width by one pixel; rotation arrows change the angle by one degree. Hold the left mouse button on an arrow to repeat the adjustment. Mouse-wheel scrolling does not adjust these sliders.
+Use Size, Rotate and Mirror to match the artwork to your puppet. Size arrows change the width by one pixel; rotation arrows change the angle by one degree. Hold the left mouse button on an arrow to repeat the adjustment. Mouse-wheel scrolling does not adjust these sliders.
 
-**Match size from Left** copies the left hand's width to the right hand; **Match size from Right** copies the right hand's width to the left. Each hand retains its own image proportions.
+Match size from Left copies the left hand's width to the right hand; Match size from Right copies the right hand's width to the left. Each hand retains its own image proportions.
 
-### Preview / Hand joints
+Preview / Hand joints
 
 The embedded preview shows the puppet and both hands. Select the layer to manipulate, then hold the left mouse button and drag in the preview. The Studio preview moves the selected layer.
 
-Use **Pin left hand** / **Pin right hand** to pick a rotation pivot on that hand. Rotation then works around that point. **Lock joint** prevents independent dragging and repinning; unlock it to reposition the hand. Collapse **Hand joints** once configured. Hands and their saved motion are relative to the puppet, so they follow its position and scale.
+Use Pin left hand / Pin right hand to pick a rotation pivot on that hand. Rotation then works around that point. Lock joint prevents independent dragging and repinning; unlock it to reposition the hand. Collapse Hand joints once configured. Hands and their saved motion are relative to the puppet, so they follow its position and scale.
 
-### Create an animation: facepalm example
+Create an animation: facepalm example
 
-1. Load the facepalm hand, select it and set **Time (seconds)** to 0.00.
-2. Position, resize and rotate it for the start of the gesture. Click **Add / replace key**.
-3. Set the time to 1.00, move the hand to the forehead and click **Add / replace key**.
+1. Load the facepalm hand, select it and set Time (seconds) to 0.00.
+2. Position, resize and rotate it for the start of the gesture. Click Add / replace key.
+3. Set the time to 1.00, move the hand to the forehead and click Add / replace key.
 4. Copy that key and paste it later to hold the pose. Paste a copy of the first key later still to return to the starting pose.
-5. Enter an **Animation name**, click **Save**, then **Play animation**.
+5. Enter an Animation name, click Save, then Play animation.
 
 ## 24. Hand keyframes — automatic saving, timing, copy and paste
 
-### Add / replace key / Update frame pose
+Add / replace key / Update frame pose
 
-**Add / replace key** captures position, size, rotation, pivot, mirror and visibility at the displayed time. A blue circle marks the key. At an occupied time it replaces that key. **Update frame pose** also captures the current pose at the displayed time.
+Add / replace key captures position, size, rotation, pivot, mirror and visibility at the displayed time. A blue circle marks the key. At an occupied time it replaces that key. Update frame pose also captures the current pose at the displayed time.
 
 Position, size and rotation interpolate between keys. Mirror and visibility switch at key times. A still-image clip can hold a pose over its duration; use multiple motion keys to animate movement.
 
-### Automatic keyframe saving
+Automatic keyframe saving
 
-Select an existing blue keyframe and change the hand's position in the Studio preview, size, rotation or mirror setting. Those edits save automatically: you do not need to press **Add / replace key** again. Preview dragging saves when you release the mouse.
+Select an existing blue keyframe and change the hand's position in the Studio preview, size, rotation or mirror setting. Those edits save automatically: you do not need to press Add / replace key again. Preview dragging saves when you release the mouse.
 
-At an exact existing key time, pose adjustments can also update that key. Editing between keys adds a motion key at the playhead. Scrubbing, playback and live puppeteering do not automatically rewrite the animation.
+At an exact existing key time, pose adjustments can also update that key. Editing the hand between keys adds a motion key at the playhead. Scrubbing, playback and live puppeteering do not automatically rewrite the animation.
 
-### Blue keyframe circles
+Blue keyframe circles
 
-Click a blue circle to select and preview it. Drag it left or right to retime it; release to save. Keys stop before neighbouring keys to avoid overwriting them accidentally. Selected dots remain selected while using the time arrows or supported pose controls.
+Click a blue circle once to select and preview it. Click and hold the already-selected circle, then drag it left or right to retime it; release to save. Keys stop before neighbouring keys to avoid overwriting them accidentally. Selected dots remain selected while using the time arrows or supported pose controls.
 
-### Time arrows / Time (seconds) / Preview time
+Time arrows / Time (seconds) / Preview time
 
-With a blue dot selected, the time arrows move that key by 0.10 seconds and save its timing. Without a selected dot, they rewind or advance the preview time. Hold an arrow to repeat.
+With a blue dot selected, the time arrows move that key by one frame (0.04 seconds at 25 fps) and save its timing. Without a selected dot, they rewind or advance the preview time. Hold an arrow to repeat.
 
-The orange playhead shows the current time. Click or drag empty motion-timeline space to scrub. Entering a value in **Time (seconds)** chooses the time; click **Preview time** to apply the animation there. The timeline supports up to 120 seconds.
+The orange playhead shows the current time. Click or drag empty motion-timeline space to scrub. Entering a value in Time (seconds) chooses the time; click Preview time to apply the animation there. The timeline supports up to 120 seconds.
 
-### Copy keyframe / Paste keyframe
+Copy keyframe / Paste keyframe
 
-Right-click a blue dot and choose **Copy keyframe**. Right-click the motion timeline at the desired time and choose **Paste keyframe**. The copied pose is saved at that time. Copying makes a snapshot, so later edits to the original do not change the copy.
+Right-click a blue dot and choose Copy keyframe. Right-click the motion timeline at the desired time and choose Paste keyframe. The copied pose is saved at that time. Copying makes a snapshot, so later edits to the original do not change the copy.
 
-At an occupied time the option says **Paste keyframe (replace here)**. Copy once and paste repeatedly to create holds or repeated poses. The clipboard copy lasts for the app session.
+At an occupied time the option says Paste keyframe (replace here). Copy once and paste repeatedly to create holds or repeated poses. The clipboard copy lasts for the app session.
 
-### Delete key / Clear keys
+Delete key / Clear keys
 
-Select a dot and use **Delete key** to remove it. **Clear keys** asks before clearing the animation. Neither deletes the original artwork. See **Undo keyframe / Redo keyframe** below.
+Select a dot and use Delete key to remove it. Clear keys asks before clearing the animation. Neither deletes the original artwork. See Undo keyframe / Redo keyframe below.
 
 ## 25. Image-clip timeline — add, drag, stretch, split and replace
 
 The thumbnail strip controls which still image is displayed and for how long. The blue-dot timeline controls movement. Use them together for an open hand changing into a clenched fist while the arm moves.
 
-### Add image frame / drag and drop
+Add image frame / drag and drop
 
-Use **Add image frame** to browse for an image, or drag an image file from Windows into empty image-timeline space at the desired time. Adding an image frame creates a pose key and a timed image clip. PNG, JPG/JPEG, BMP and GIF still images are supported.
+Use Add image frame to browse for an image, or drag an image file from Windows into empty image-timeline space at the desired time. Adding an image frame creates a pose key and a timed image clip. PNG, JPG/JPEG, BMP and GIF still images are supported.
 
 The file picker remains available; drag and drop is an additional option.
 
-### Stretch / trim / move a clip
+Stretch / trim / move a clip
 
 Select a thumbnail clip. Drag its left or right edge to shorten or extend the image's displayed duration. Drag the clip body left or right to move it. Neighbouring clips limit movement and trimming so clips do not overlap.
 
 The image strip and blue keys are separate: moving or trimming an image clip does not retime the motion keys. Gaps in the image sequence hide the hand during those gaps.
 
-### Split at playhead / Delete clip
+Split at playhead / Delete clip
 
-Place the orange playhead inside a clip and click **Split at playhead**. This makes two image segments without changing the existing motion keys. Select a clip and click **Delete clip** to remove that segment.
+Place the orange playhead inside a clip and click Split at playhead. This makes two image segments without changing the existing motion keys. Select a clip and click Delete clip to remove that segment.
 
-### Replace an image by dropping onto a clip
+Replace an image by dropping onto a clip
 
-Drop one image file directly onto an existing clip to replace its picture. This preserves that clip's timing and the animation's position, size and rotation. You can split a clip, then replace just one segment—for example, an open hand becoming a fist. The same drop-to-replace action works on a blue key or a thumbnail in **View details**.
+Drop one image file directly onto an existing clip to replace its picture. This preserves that clip's timing and the animation's position, size and rotation. You can split a clip, then replace just one segment—for example, an open hand becoming a fist. The same drop-to-replace action works on a blue key or a thumbnail in View details.
 
-### Movie files and current editing limits
+Movie files and current editing limits
 
-Movie files still work as hand layers, and keyframes can animate their position, size and rotation. The hand's movie **Play / Pause** controls video playback separately from **Play animation**.
+Movie files still work as hand layers, and keyframes can animate their position, size and rotation. The hand's movie Play / Pause controls video playback separately from Play animation.
 
 The thumbnail clip editor edits still-image durations. It does not trim movie footage, change video playback speed, stretch video or export a rendered video. GIF files are treated as still images. Movie decoding depends on the codecs available in Windows.
 
-### View details
+View details
 
-Click **View details** to open the keyframe information and image list in a separate window. Close it with X when finished; the Studio stays open.
+Click View details to open the keyframe information and image list in a separate window. Close it with X when finished; the Studio stays open.
 
 ## 26. Animation name / Save / Saved hands / Load saved / Undo keyframe
 
-### Saving and character-specific hand libraries
+Saving and character-specific hand libraries
 
-Enter an **Animation name**, then click **Save**. Click **Save** after changing the name or **Loop** preference. Adding, replacing, deleting, pasting and retiming keys, editing image clips and adjusting an existing key's pose save automatically.
+Enter an Animation name, then click Save. Click Save after changing the name or Loop preference. Adding, replacing, deleting, pasting and retiming keys, editing image clips and adjusting an existing key's pose save automatically.
 
 Each of the six characters has its own saved hand library. The three puppet profiles within that character share its library, while each profile retains its own loaded hand slots and setup. A hand saved for Agent Hate does not appear in Vader's library.
 
 There is one saved animation per full hand-file path within each character. Different files—even identically named files in different folders—can have separate presets. Using the same file in another character gives that character its own preset. Renaming an animation changes its label; it does not create a second preset for the same file.
 
-Choose a preset in **Saved hands** and click **Load saved**. The artwork and animation load into the selected hand slot at its first saved pose. Playback does not begin automatically. Save a facepalm, load and save a different martini hand, then reload either gesture whenever needed.
+Choose a preset in Saved hands and click Load saved. The artwork and animation load into the selected hand slot at its first saved pose. Playback does not begin automatically. Save a facepalm, load and save a different martini hand, then reload either gesture whenever needed.
 
-### Play animation / Pause / Stop / restore / Loop
+Play animation / Pause / Stop / restore / Loop
 
-**Play animation** plays or resumes the saved gesture. **Pause** holds the current pose. A non-looping gesture holds its final pose; **Loop** repeats it. **Stop / restore** returns to the pose from before preview/playback. Switching character or puppet profile stops its animations.
+Play animation plays or resumes the saved gesture. Pause holds the current pose. A non-looping gesture holds its final pose if the resting hand was On, or hides again if it was Off; Loop repeats it. Stop / restore returns to the pose from before preview/playback. Switching character or puppet profile stops its animations.
 
-### Undo keyframe / Redo keyframe
+Undo keyframe / Redo keyframe
 
-The Studio's **Undo keyframe** and **Redo keyframe** buttons reverse and restore saved animation edits, including dropped/replaced pictures, added or deleted keys, timing changes, clip splits/trims and automatically saved pose changes.
+The Studio's Undo keyframe and Redo keyframe buttons reverse and restore saved animation edits, including dropped/replaced pictures, added or deleted keys, timing changes, clip splits/trims and automatically saved pose changes.
 
-Use **Ctrl+Z** to undo and **Ctrl+Y** or **Ctrl+Shift+Z** to redo while the Studio is active. Animation history is separate from the main controls' puppet setup history. It is session history, not a permanent version archive; up to 100 animation edits are retained per hand/character during the session.
+Use Ctrl+Z to undo and Ctrl+Y or Ctrl+Shift+Z to redo while the Studio is active. Animation history is separate from the main controls' puppet setup history. It is session history, not a permanent version archive; up to 100 animation edits are retained per hand/character during the session.
 
-### Saved animation files and older presets
+Saved animation files and older presets
 
-Public presets are saved under **%APPDATA%\PuppetDesk\hand-animations\character-1** through **character-6**. Updates preserve these settings. Existing legacy presets are copied into a character's library when their hand file is loaded; the legacy copy is retained.
+Hand presets are saved under %APPDATA%\PuppetDesk\hand-animations\character-1 through character-6. Updates preserve these settings. Existing legacy presets are copied into a character's library when their hand file is loaded; the legacy copy is retained.
 
-Back up the hand-animations folder and the original image/movie files. Presets store file paths, not embedded artwork. Moving or renaming artwork can break the association. There is no portable animation export/import button. Public and development settings remain separate.
+Back up the hand-animations folder and the original image/movie files. Presets store file paths, not embedded artwork. Moving or renaming artwork can break the association. Import hands copies saved local animations from other characters and views; it is not a portable export package. Public and development settings remain separate.
 
 ## 27. Hands — Live Hand Puppeteering
 
-Click the wide **Hands — Live Hand Puppeteering** button in the main controls. This opens the performance window for using saved hands without keeping the Studio open. Its header identifies the active character and puppet profile.
+Click Live Hand Puppeteering in the main controls. This opens the performance window for using saved hands without keeping the Studio open. Its header identifies the active character and puppet profile.
 
-### Load saved / Load file...
+Load saved / Load file...
 
-Each hand has a dropdown listing the active character's saved animations. Pick one and click **Load saved**. Use **Load file...** to choose artwork directly. Changing character refreshes the libraries to that character's hands.
+Each hand has a dropdown listing the active character's saved animations. Pick one to load it immediately. Use Load file... to choose artwork directly. Changing character refreshes the libraries to that character's hands.
 
-### Select left hand / Select right hand / drag in the preview
+Select left hand / Select right hand / drag in the preview
 
 Use the selection buttons or click a visible hand in the preview. Hold the left mouse button and move it to puppet the hand in real time. Dragging pauses that hand's keyframe playback. Unlock its joint in the Studio if you need to move a locked hand.
 
 Live dragging changes the performance pose; it does not overwrite the saved keyframes. The selected hand is highlighted in the preview.
 
-### Play / Pause / Stop
+Play / Pause / Stop
 
 Each hand has independent playback controls for its saved keyframe animation. These are separate from a movie file's own playback controls.
 
-### Reset to original position
+Reset to original position
 
 This stops the hand's keyframe animation and restores the original pose remembered for that loaded hand in the current character/profile. Loading a saved animation establishes its starting pose for reset. Use it to recover after moving a hand during a performance.
 
-### Hand off / Hand on / Size / Rotate / Mirror
+Hand off / Hand on / Size / Rotate / Mirror
 
-The visibility button says what clicking it will do: **Hand off** hides a visible hand; **Hand on** shows it. Changing selection does not hide the other hand.
+The visibility button says what clicking it will do: Hand off hides a visible hand; Hand on shows it. Changing selection does not hide the other hand.
 
 Adjust size, rotation and mirroring independently for either hand. The size and rotation arrows support press-and-hold repetition. Live adjustments do not rewrite saved animation keys.
 
-### Open Hand Animation Studio / window behaviour / hotkeys
+Open Hand Animation Studio / window behaviour / hotkeys
 
-Click **Open Hand Animation Studio** when you need to edit or create a saved animation. Close either hand window with X to hide it; playback can continue.
+Click Open Hand Animation Studio when you need to edit or create a saved animation. Close either hand window with X to hide it; playback can continue.
 
-Click the main controls, Studio or live window to bring that window forward. With **Global (also active in other applications)** checked, the assigned Left / Front / Right hotkeys remain active while either hand window is active. With Global off, view hotkeys are restricted to the main controls.
+Click the main controls, Studio or live window to bring that window forward. With Global (also active in other applications) checked, the assigned Left / Front / Right hotkeys remain active while either hand window is active. With Global off, view hotkeys are restricted to the main controls.
+
+Opening an internet room: Start Hosting opens an animated status window with elapsed time. Cancel or close it to stop opening the room. When connected, the same window displays Manage Guests and the invitation.
 
 
-## Guest-controlled OBS movement (1.8.0)
+Guest-controlled OBS movement (1.8.0)
 
 Both Windows performers use an updated Puppet Desk. Each PC talks only to its own OBS. In OBS > Tools > WebSocket Server Settings enable the server. In Puppet Desk right-click a character name, open OBS settings and save the local port and password (default port 4455). Automatic scene switching is optional. Use an OBS version that reports scene UUIDs. There is no stream key to exchange and no need to start streaming or recording.
-
-In **Manage Guests → Connected guests**, each entry starts with its connection ID. After assignment, the same entry shows the host’s character and puppet slot names immediately after the ID.
 
 Host: Place the guest's Window Capture in the desired scene. Open Hosting > Manage Guests, select the connected guest, then Guest OBS movement. Choose the local scene and its Window Capture, click Allow guest movement, then Done. This works at join time or later, and you can reopen it at any time to revoke movement or reset to the starting position. A scene item can belong to one guest at a time. Choose the item in the actual scene containing it; moving an item inside a nested scene affects all uses of that nested scene.
 
@@ -1023,18 +1172,17 @@ Client: Join using the normal invitation. In Connection > Follow OBS puppet, cho
 
 After an OBS interruption the first sample establishes a new baseline. After a room disconnect the position stays put; reconnect and select the capture again, and have the host grant permission again. Older rooms may still support performance controls without offering movement. A custom relay must run the updated room code.
 
-## Mobile Connect with Discord on Android
+Connected guests: Each row starts with the guest connection ID. After assignment, the same row shows the host’s character and puppet slot names beside that ID. Select that row to manage its OBS movement permissions.
 
 Android and Discord: Open Mobile Connect using the host’s Copy phone link. If automatic mouth movement stalls, Retry mic requests a fresh microphone stream and may interrupt Discord. To leave the microphone to Discord, select Use touch mouth and hold Hold to open mouth while speaking. Release to close. Start Mic returns to voice activation. Facing and room controls work in either mode.
 
-## Saved mobile pictures
-
-Mobile pictures: Use Copy phone link from the host and open it in the same regular browser on the same phone. Assigned pictures show thumbnails, filenames and save status. New rooms share this browser’s saved slots. Pictures saved on an older temporary room address cannot automatically move to the new address; select them once on the permanent Mobile Connect page. Private browsing, clearing site data and switching browsers can remove or isolate stored pictures.
+Mobile pictures: Use Copy phone link from the host and open it in the same regular browser on the same phone. Assigned pictures show thumbnails, filenames and save status. Pictures are saved for that room address in browser storage. A new temporary room address cannot read the previous address’s pictures; select them again when needed. Private browsing, clearing site data and switching browsers can remove or isolate stored pictures.
 
 
-## Puppet Desk 1.8.4 — sharing, trusted returns and capture windows
 
-### Artwork sharing security
+## PUPPET DESK 1.8.4 — SHARING, TRUSTED RETURNS AND CAPTURE WINDOWS
+
+Artwork sharing security
 The host accepts puppet pictures as PNG image data, checks dimensions and decodes
 and rewrites each picture. Saved hand media shared over multiplayer is limited to
 PNG, JPG and JPEG source images, converted to PNG for transfer. Movie-file, GIF
@@ -1054,7 +1202,7 @@ accepted; metadata is limited to 2 MB. Live frames are limited to 384 x 384 and
 are limited to three attempts per minute per connection. These checks reduce
 risk; they are not an antivirus guarantee. Keep Windows and Puppet Desk updated.
 
-### Trust this puppet
+Trust this puppet
 In Hosting > Manage Guests, assign a puppet, then click Trust this puppet.
 A returning desktop guest proving the same identity is automatically assigned the
 saved host slot, including its saved size and desktop location. Importing updated
@@ -1067,7 +1215,7 @@ assignment. Desktop identities depend on the client's Windows account and select
 character/puppet slot. Mobile guests currently do not provide this desktop return
 identity and require assignment on reconnect.
 
-### Fit capture window
+Fit capture window
 Open Puppet views > Fit capture window, choose extra padding in pixels, and click
 Fit capture window. It fits around the puppet image canvas and currently visible
 hands across the available puppet views, without moving the artwork on the desktop.
@@ -1078,3 +1226,133 @@ again. Use enough padding for the whole animation. Reset capture window restores
 automatic window sizing. This changes capture dimensions, so check framing in OBS.
 The setting is saved per puppet. For guests, select the guest in Manage Guests and
 use Fit guest capture window; the host's capture settings are saved for that slot.
+
+
+
+OWNER-ISSUED ACTIVATION CODES (1.10.0)
+New installations: accept the agreement, choose Enter activation code, paste the
+private PD- code supplied by the publisher, and click Activate. Internet and the
+licensing service are required for first activation. Existing registrations keep their number and label. Copies that never used a code
+now require one; pending registration alone does not permit use. Known revoked
+licences remain revoked unless explicitly restored or reactivated by the owner.
+Each installation requires an activation; the code limit is set by the publisher.
+Keep your code private. Reinstalling or losing local licence data may require the
+publisher to reset its used activations. No automatic free registration remains.
+
+Checks happen at startup (including opening after updates), manually, and through
+the live connection described below. An offline app cannot receive a newly
+issued revocation until it reconnects. Previously received revocations stay saved. Installing updates alone
+does not run a check. No offline countdown or automatic update-enforced check is
+claimed. No artwork or personal settings are deleted by licensing.
+
+
+LIVE LICENCE STATUS AND CONNECTION HISTORY
+While Puppet Desk runs, it keeps one authenticated connection for signed status
+notifications. Revocation disables puppet control and displays Licence revoked
+with Exit Puppet Desk; closing the notice also exits. A disconnected app retains
+its last signed status and retries the live connection after about one minute.
+New revocations cannot reach offline clients. Heartbeats are not separate HTTP
+check requests. Both server and client must be updated for live notifications.
+ACTIVATION CONTACT AND PENDING REQUESTS (1.10.1 / build 91)
+After accepting the updated agreement, unactivated copies show the activation
+prompt before any puppet display or controls are created. Existing installations
+that never activated with a code must now activate as well. Previously code-based
+activations remain usable unless revoked/reset. A cached legacy active receipt
+cannot unlock this update offline.
+Contact @DemonSir696 at https://x.com/DemonSir696 for an activation code. Send the
+request number displayed on the prompt privately so the owner can match it.
+Enter the complete code and click Activate. Cancel/closing the activation dialog
+returns to the blocked startup window; Exit closes the app. Artwork is preserved.
+Once activated, the existing offline policy remains unchanged.
+PUBLIC UPDATE INSTALLATION (1.11.0 / build 105)
+Close Puppet Desk, then run Puppet Desk or Update Puppet Desk to install the
+latest public release. New users download Install-Puppet-Desk.exe from:
+https://github.com/anonimations696/Puppet-Desk/releases/latest
+No GitHub login is required for the public download. Both Puppet Desk.exe and
+Update Puppet Desk.exe are installed. Saved settings are retained.
+
+PUBLIC STARTUP UPDATE CHECK (1.10.1 / build 91)
+After installing this update once, open Puppet Desk normally. The public app
+checks the official release, installs an available verified update, and opens
+Puppet Desk. The old Update Puppet Desk shortcut still works if present. New
+installs create the Puppet Desk shortcut; the updater remains an internal helper.
+If the update service is unavailable, a verified installed copy can open under
+its normal licence checks. This does not bypass the agreement, activation or a
+known revoked licence. When another copy is already running, the update check
+still runs but replacement waits until all copies are closed. Startup is not a
+background update or an update to an already running performance. Development
+keeps its existing private updater flow. Existing older public copies need to
+run Update Puppet Desk once to receive this startup-check feature.
+
+
+## BUILD 92 — HAND HOTKEY BOARD
+
+Open Hands — Live Hand Puppeteering, then Hand Hotkey Board. This separate,
+resizable window stays open while the controls, studio or live hands window is
+used. Closing the board hides it; saved shortcuts remain available.
+
+Each hand card has a thumbnail and clickable actions. Current left/right hand
+cards toggle that hand on/off. Each saved preset has left-hand and right-hand
+cards with Load hand and Play animation actions. Load restores the saved first
+pose (including size, rotation and placement). Play loads that preset and starts
+its saved animation from the beginning, using its saved Loop setting.
+
+Click the shortcut field and press the desired key or key combination. Turn Num
+Lock on to assign NumPad0–NumPad9; these are different from the top-row numbers.
+Backspace/Delete clears a binding. Escape leaves the field. Holding a shortcut
+key does not repeatedly restart its animation. Conflicting facing, editing, or
+same-view hand shortcuts are rejected; Windows conflicts show “(in use)”.
+
+Assignments are saved locally for the selected character, puppet slot and view
+library. Front, shared Left/Right (Side), and Back have separate assignments.
+The same key may be reused in different contexts. Left and Right share the Side
+library and retain the existing mirrored poses/animation behaviour. A shortcut
+never switches to another character or view. Deleted presets cannot be triggered.
+
+Global applies to the entire hand board, separately from the facing hotkeys.
+Checked: hand shortcuts also work while another application is active.
+Unchecked: they work only while Puppet Desk controls, the studio, live hands or
+this board is active. Shortcuts pause while typing into fields in Puppet Desk.
+Key assignments are not included in artwork sent to a multiplayer host.
+Available in both editions from build 105.
+
+BUILD 93 — HAND BOARD DRAG SELECTION FIX
+Hand Hotkey Board load/play actions preserve the selected editing layer.
+Playing a saved hand no longer switches desktop dragging from the puppet to
+that hand, including when the hand has a locked joint. Select puppet at the top
+of the board selects the puppet for dragging; attached hands follow normally.
+The main Hands row now has two equal buttons: Live Hand Puppeteering and
+Hand Hotkey Board, for direct access to either window.
+
+BUILD 94 — ASSIGNED HAND BOARD SLOTS
+Saved-library entries no longer fill every board card automatically.
+Each character, pose and view bank has left/right slots. Unassigned slots are
+blank. Load opens the file picker for that slot; choosing the original artwork
+also restores its saved animation for this character/view. Use hand applies
+the assigned pose; Play animation runs it. Clear empties only that board slot,
+leaving its saved animation in the studio library. Four rows are shown initially,
+with another empty row provided as the board fills. Assignments survive restart.
+Front, side and back banks stay separate; left/right facing share the side bank.
+The two Current hand cards show only the currently loaded left and right hands.
+Existing hotkeys remain saved but preset keys activate only assigned board hands.
+
+BUILD 95 — LOAD NAMED ANIMATIONS
+Each Hand Hotkey Board slot has a separate Load animation button. It opens a
+list of saved animation names for the active character and view. Select one and
+click Load animation (or double-click it) to assign its hand and saved animation,
+including the saved pose, sizes, rotation, keyframes and loop setting.
+Load continues to browse image/movie files. Cancel leaves the slot unchanged.
+Missing artwork is identified and cannot be loaded until the file is restored.
+
+BUILD 96 — CURRENT HAND STATE BUTTONS
+The two Current hand buttons at the top of the Hand Hotkey Board show On when
+that hand is loaded and visible, or Off when hidden or unloaded. Clicking toggles
+visibility. Their labels also follow hotkeys, animation and other hand controls.
+An unloaded hand shows Off with its toggle disabled.
+
+BUILD 97 — PHONE INVITATION LINK
+Copy phone link now opens Mobile Connect served by the active internet room,
+instead of the discontinued GitHub Pages address. No GitHub login is required.
+Keep the host and internet room open while guests use the link. Opening a new
+internet room creates a new link; copy and send that new link to phone guests.
+
