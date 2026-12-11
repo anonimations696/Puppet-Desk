@@ -1,4 +1,4 @@
-# Puppet Desk · version 1.11.0 · build 105
+# Puppet Desk · version 1.12.0 · build 106
 
 Developed by Hate and LaMDA. PNGTuber and 2D VTuber software for Windows, with voice-reactive puppets, multiplayer guests, hand animations and OBS controls.
 
@@ -10,23 +10,33 @@ An owner-issued activation code is required. Accept the [licence agreement](EULA
 
 ## New in this release
 
-- **Hand Hotkey Board:** independent thumbnail slots, Load file and Load animation, numeric-keypad bindings, view-specific assignments and a Global option.
-- **Import hands:** copy another character/view's saved hand, media and animation into an independently editable preset.
-- **Copy puppet / Paste puppet:** includes all hand libraries, media, board assignments and hand hotkeys.
-- **Hand Off:** an animation can play temporarily and hide again when finished; reloading no longer turns an Off hand on.
-- **Size counters:** 0 / + / − readouts, consistent zero points for newly added keys and single-step arrows.
-- **Lock preview position:** prevents accidental body/window dragging while leaving hand editing and minimize available.
-- **Keyframe selection:** first click selects; a second click-and-drag retimes the key.
-- **Transparent OBS output:** optional local Browser source preserving PNG alpha without Chroma Key.
-- **Mobile Connect:** phone invitations use the active room address.
+- **Empty Studio on opening:** hands and saved animations must be explicitly loaded before editing. Reopening or changing character, profile or facing clears the editing selection without clearing live hands.
+- **Typed size and rotation:** enter signed size changes or rotation degrees beside the sliders.
+- **Copy traits / Paste traits:** choose size, rotation and/or position; other keyframe properties stay unchanged. Undo and redo are supported.
+- **Delete saved hand:** preview the current view’s animations, confirm deletion, and clear their assigned hotkeys.
+- **Cut:** the renamed clip-splitting button.
 
 ## User manual
 
 Sections use the names shown in the controls. Use Ctrl+F to find a function.
 
-## PUPPET DESK — BUILD 105 / PUBLIC VERSION 1.11.0
+## PUPPET DESK — BUILD 106 / PUBLIC VERSION 1.12.0
 
-Build 105 features are available in both editions. This is the public edition. Its settings and OBS window names remain unchanged.
+Build 106 features are available in both editions. This is the public edition. Its settings and OBS window names remain unchanged.
+
+## HAND ANIMATION STUDIO — BUILD 106
+
+Opening or reopening the Studio starts with no editing hand loaded. Animation name is blank; the library shows Saved hands. Existing live puppet hands keep their setup, but are hidden from the Studio preview and cannot be edited there until explicitly loaded. Changing character, puppet profile, or facing also clears the Studio selection.
+
+Load Left hand / Load Right hand: browse for a file. Saved hands / Load saved: select an existing animation and explicitly load it. Import hands and Paste hand also load an editing hand. Opening the dropdown alone does not load or change anything.
+
+Size / Rotate text fields: type a signed size change (0, +17, -8) or a rotation in degrees, then press Enter or leave the field. Size uses the same zero reference as its slider. Invalid text restores the current value; values outside the slider range are clamped. Loaded keyframe edits save automatically, as slider edits do.
+
+Copy traits: select a blue keyframe, open Copy traits, tick Size, Rotation and/or Position, then Copy. Select another keyframe and click Paste traits. Only the selected traits change; timing, artwork, mirror, pivot and visibility are preserved. Undo keyframe reverses the paste. Ctrl+C/Ctrl+V still copy/paste the complete keyframe.
+
+Cut: the renamed Split at playhead button cuts an image clip at the orange playhead. Existing motion keys stay in place.
+
+Delete saved hand: opens a list for the current character and front, shared side, or back view. Select an animation and use Play/Stop to preview it without loading it into the live puppet. Click Delete and confirm Yes. The saved animation and its assigned hotkeys are removed, including assignments in the character's three puppet profiles for that view. Original image/movie files and other characters/views remain. The default confirmation choice is No.
 
 ## HAND OFF / ANIMATION PLAYBACK (BUILD 105)
 
@@ -225,7 +235,7 @@ Guest mouth source (development): In Hosting > Manage Guests, select the connect
 
 Hosting — Manage Guests: While hosting, click Hosting · N guests → Manage Guests… to reopen the window. Connected guests shows all current connections and their assigned host character and puppet slot. Closing the window keeps the room and puppets running.
 
-Hand Animation Studio: Copy hand copies the loaded hand in the selected slot. Change facing, choose the destination hand slot, and use Paste hand. The new preset has independent artwork, image clips and motion keys. Its name ends in L, R or Front. Delete saved hand removes the selected library entry after confirmation; original artwork stays on disk.
+Hand Animation Studio: Copy hand copies the loaded hand in the selected slot. Change facing, choose the destination hand slot, and use Paste hand. The new preset has independent artwork, image clips and motion keys. Its name ends in L, R or Front. Delete saved hand opens the current view library with Play/Stop preview and a confirmation before removing an animation and its assigned hotkeys; original artwork stays on disk.
 
 Hand Animation Studio uses a 25 fps editing timeline. Each arrow press steps 0.04 seconds, or moves the selected key by one frame. Front and side views have separate saved hands per character. Load and save a hand while facing Left or Right to use it on both sides; the opposite facing mirrors its artwork and movement. Existing saved hands remain in Front.
 
@@ -1005,7 +1015,7 @@ Click Hand Animation Studio in the main controls to create and edit hand animati
 
 Use the Studio when making animations; use Hands — Live Hand Puppeteering when performing with saved animations. Both windows are independent: click a window to bring it forward. Their X buttons hide them without closing Puppet Desk or stopping an animation. Use the playback controls to stop it.
 
-The output window is still named PuppetDesk Puppet, and the main controls show build 105. Keep OBS Window Capture pointed at PuppetDesk Puppet. The Studio and live hand windows are tool windows excluded from normal OBS capture matching.
+The output window is still named PuppetDesk Puppet, and the main controls show build 106. Keep OBS Window Capture pointed at PuppetDesk Puppet. The Studio and live hand windows are tool windows excluded from normal OBS capture matching.
 
 Left hand / Right hand / Load Left hand / Load Right hand
 
@@ -1079,9 +1089,9 @@ Select a thumbnail clip. Drag its left or right edge to shorten or extend the im
 
 The image strip and blue keys are separate: moving or trimming an image clip does not retime the motion keys. Gaps in the image sequence hide the hand during those gaps.
 
-Split at playhead / Delete clip
+Cut / Delete clip
 
-Place the orange playhead inside a clip and click Split at playhead. This makes two image segments without changing the existing motion keys. Select a clip and click Delete clip to remove that segment.
+Place the orange playhead inside a clip and click Cut. This makes two image segments without changing the existing motion keys. Select a clip and click Delete clip to remove that segment.
 
 Replace an image by dropping onto a clip
 
