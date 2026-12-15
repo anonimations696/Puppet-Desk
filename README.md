@@ -1,4 +1,4 @@
-# Puppet Desk · version 1.12.0 · build 106
+# Puppet Desk · version 1.12.3 · build 113
 
 Developed by Hate and LaMDA. PNGTuber and 2D VTuber software for Windows, with voice-reactive puppets, multiplayer guests, hand animations and OBS controls.
 
@@ -9,6 +9,15 @@ Run **Install-Puppet-Desk.exe** for a new installation. Existing users: close Pu
 An owner-issued activation code is required. Accept the [licence agreement](EULA.txt), then contact [@DemonSir696 on X](https://x.com/DemonSir696) privately with your request number. Existing valid activations remain valid. The licensing and offline-revocation rules are unchanged.
 
 ## New in this release
+
+- **Performance:** idle previews avoid redundant redraws and hand controls refresh less often. Animation completion and guest capture resizing remain immediate.
+- **Hats:** load and position hats per view, then toggle one hat across all views with a single hotkey. Hotkey conflicts are checked across Puppet Desk.
+- **Transparent OBS output:** reconnect after startup when configured.
+- **Hand Studio:** explicitly load saved animations before editing, and interrupt prior hand playback when another hand hotkey is triggered.
+
+Licensing and the EULA remain unchanged. New installations require an owner-issued activation code. Existing valid activations remain valid.
+
+## Build 106 changes
 
 - **Empty Studio on opening:** hands and saved animations must be explicitly loaded before editing. Reopening or changing character, profile or facing clears the editing selection without clearing live hands.
 - **Typed size and rotation:** enter signed size changes or rotation degrees beside the sliders.
