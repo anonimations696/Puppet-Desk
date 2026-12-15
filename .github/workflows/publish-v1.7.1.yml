@@ -1,4 +1,4 @@
-name: Publish Puppet Desk 1.12.6
+name: Publish Puppet Desk 1.12.7
 on:
   push:
     branches: [main]
@@ -29,10 +29,10 @@ jobs:
           PY
       - name: Download verified build artifact
         env:
-          ARTIFACT_URL: 'https://sdmntpreastus2.oaiusercontent.com/files/00000000-9c38-81f6-a052-e6f79aece347/raw?se=2026-12-15T15%3A53%3A23Z&sp=r&sv=2026-06-06&sr=b&scid=fbcbfd0e-19b1-4151-89c8-959b0433a89c&skoid=c36a4874-d531-4a8d-99fc-7da0d9143d9c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-15T10%3A53%3A37Z&ske=2026-12-16T10%3A53%3A37Z&sks=b&skv=2026-06-06&sig=6kuLL7XS/huXtvkBiaqJXE3fl7fS2sKmpggs6hWkQyA%3D'
+          ARTIFACT_URL: 'https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-ab0c-82a7-bea4-cf154d2cb884/raw?se=2026-12-15T16%3A18%3A44Z&sp=r&sv=2026-06-06&sr=b&scid=e87221bd-8401-474f-b942-188fb53ed50d&skoid=1a0ef048-201c-43e0-8950-52d58956a71a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-15T08%3A35%3A46Z&ske=2026-12-16T08%3A35%3A46Z&sks=b&skv=2026-06-06&sig=g1OeNJDSACgPS5bKWMvSq07JhWKd%2BlOAWbCe2uzfjzo%3D'
         run: |
           curl --fail --location --retry 2 --retry-delay 2 --max-time 60 --output public.zip "$ARTIFACT_URL"
-          echo '9ce46f08939b9f549f3ca17a24725d5d53c5a94713db2b9d6588eead85bbbeb0  public.zip' | sha256sum --check
+          echo 'c51d84f52d86bf53c4b3431c0d2791c3e4df0ea74e949d544c77322e002a816e  public.zip' | sha256sum --check
           mkdir assets
           unzip -q public.zip -d assets
           (cd assets && sha256sum --check SHA256SUMS.txt)
@@ -48,14 +48,14 @@ jobs:
               assert b'for any reason' in exe and b'licensed, not sold' in exe
           assert info.get('application') == 'PuppetDesk'
           assert info.get('channel') == 'Public'
-          assert info.get('version') == '1.12.6'
-          assert info.get('buildNumber') == '116'
-          assert info.get('commit') == '746c38daabd9d8ebc01a7dcfda9ec77d62dbf1c5'
-          print('Verified Puppet Desk v1.12.6 Build 116; package contains no owner server')
+          assert info.get('version') == '1.12.7'
+          assert info.get('buildNumber') == '117'
+          assert info.get('commit') == '7325b3e8c7e7fa0610da469c65e2a769266b54b7'
+          print('Verified Puppet Desk v1.12.7 Build 117; package contains no owner server')
           PY
       - name: Publish release assets
         if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v1.12.6 assets/Install-Puppet-Desk.exe assets/PuppetDesk-Windows.zip assets/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Puppet Desk 1.12.6' --notes-file .github/release-notes-1.12.6.md --latest
+          gh release create v1.12.7 assets/Install-Puppet-Desk.exe assets/PuppetDesk-Windows.zip assets/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Puppet Desk 1.12.7' --notes-file .github/release-notes-1.12.7.md --latest
