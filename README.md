@@ -1,4 +1,4 @@
-# Puppet Desk · version 1.12.4 · build 114
+# Puppet Desk · version 1.12.5 · build 115
 
 Developed by Hate and LaMDA. PNGTuber and 2D VTuber software for Windows, with voice-reactive puppets, multiplayer guests, hand animations and OBS controls.
 
@@ -9,6 +9,10 @@ Run **Install-Puppet-Desk.exe** for a new installation. Existing users: close Pu
 An owner-issued activation code is required. Accept the [licence agreement](EULA.txt), then contact [@DemonSir696 on X](https://x.com/DemonSir696) privately with your request number. Existing valid activations remain valid. The licensing and offline-revocation rules are unchanged.
 
 ## New in this release
+
+- **Static hand hotkeys:** Hold / release keeps a hand visible until pressed again, then restores the default hand.
+- **Edit static pose:** open a hand from the Hotkey Board in Studio, resize and position it, then click Save static pose.
+
 
 - **Default hands:** set or clear a default per view in Live Hand Puppeteering or Hand Animation Studio. The default returns after a hotkey gesture finishes or stops.
 - **Keyframe preview:** clicking a keyframe and scrubbing immediately displays the hand at that time for editing.
